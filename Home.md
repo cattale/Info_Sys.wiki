@@ -21,4 +21,4 @@ Welcome to the JavaMusic wiki!
 [8. Отчет](https://github.com/cattale/Info_Sys/wiki/8.-Отчет)
 
 Скринкаст:
-[![Counting Stars](http://i.imgur.com/z5ZY9Lo.png)](http://www.youtube.com/watch?v=hT_nvWreIhg "OneRepublic - Counting Stars")
+[![JavaMusic](http://i.imgur.com/GmXzmdz.png)](https://youtu.be/91c3iYAAkIc "Информационная система. Проектирование архитектур ПО")
