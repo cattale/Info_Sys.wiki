@@ -22,3 +22,6 @@ Welcome to the JavaMusic wiki!
 
 Скринкаст:
 [![JavaMusic](http://i.imgur.com/GmXzmdz.png)](https://youtu.be/91c3iYAAkIc "Информационная система. Проектирование архитектур ПО")
+
+Дополнительный скринкаст:
+[![JavaMusic](http://i.imgur.com/tvrgFDR.png?1)](https://youtu.be/H1QZ3CwqHJc "Проектирование архитектур ПО. Дополнение ")
